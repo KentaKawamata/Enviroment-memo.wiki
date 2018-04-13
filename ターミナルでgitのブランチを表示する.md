@@ -1,5 +1,15 @@
+### 1, git-completion.bashをダウンロードする
 
-### 2.bashrcに以下を追加
+[ダウンロードページ](https://github.com/git/git/tree/master/contrib/completion)
+
+```
+$ sudo mkdir -p /usr/local/git/contrib/completion/
+$ cd /usr/local/git/contrib/completion/
+$ sudo cp ~/git-completion.bash ./
+$ source git-completion.bash
+```
+
+### 2, bashrcに以下を追加
 
 ```shell-session:.bashrc
 # git settings
