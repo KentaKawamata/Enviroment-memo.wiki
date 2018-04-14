@@ -27,6 +27,7 @@ $ sudo su
 # ldconfig
 # exit
 $ cd ~
+```
 
 ## 4, バージョン表示でインストールを確認
 
