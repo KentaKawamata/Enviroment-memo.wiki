@@ -7,8 +7,8 @@
 |OpenCV|4.0.0|
 |C++|c++11|
 
-[参考ページ](http://www.codebind.com/cpp-tutorial/install-opencv-ubuntu-cpp/)
-[参考動画](https://www.youtube.com/watch?v=6pABIQl1ZP0)
+- [参考ページ](http://www.codebind.com/cpp-tutorial/install-opencv-ubuntu-cpp/)
+- [参考動画](https://www.youtube.com/watch?v=6pABIQl1ZP0)
 
 
 ## 1, 必要なライブラリをインストール
