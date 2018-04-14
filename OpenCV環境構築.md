@@ -6,6 +6,7 @@
 |g++|g++5.4.1|
 |OpenCV|4.0.0|
 |C++|c++11|
+|cmake|3.5.1|
 
 - [参考ページ](http://www.codebind.com/cpp-tutorial/install-opencv-ubuntu-cpp/)
 - [参考動画](https://www.youtube.com/watch?v=6pABIQl1ZP0)
