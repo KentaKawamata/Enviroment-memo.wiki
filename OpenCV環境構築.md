@@ -5,7 +5,7 @@
 |gcc|gcc5.4.1|
 |g++|g++5.4.1|
 |OpenCV|4.0.0|
-|C++|c++11|
+|C++|c++14|
 |cmake|3.5.1|
 
 - [参考ページ](http://www.codebind.com/cpp-tutorial/install-opencv-ubuntu-cpp/)
@@ -49,7 +49,7 @@ $ cd ~
 $ pkg-config --modversion opencv
 ```
 
-## 5, サンプルコードを動かしてみる(C++11)
+## 5, サンプルコードを動かしてみる(C++14)
 
 ```
 $ mkdir cpp_test
@@ -59,6 +59,6 @@ $ vi main.cpp
 ```
 
 ```
-$ g++ main.cpp -std=c++11  -o output `pkg-config --cflags --libs opencv`
+$ g++ main.cpp -std=c++14  -o output `pkg-config --cflags --libs opencv`
 $ ./output
 ```
